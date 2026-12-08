@@ -6,22 +6,24 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test:smoke": "playwright test"
   },
   "dependencies": {
-    "next": "^16.1.6",
-    "pinata": "^2.5.1",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4"
+    "next": "^16.5.1",
+    "pinata": "^2.8.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "baseline-browser-mapping": "^2.10.0",
+    "baseline-browser-mapping": "^2.11.43",
     "eslint": "^9",
-    "eslint-config-next": "16.0.1",
+    "eslint-config-next": "16.5.1",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
