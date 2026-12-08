@@ -2,13 +2,12 @@
 
 Decentralized notes on IPFS powered by Pinata. Write, pin, and share via unique CIDs.
 
-- Live demo: https://hashnotes.casaislabs.com
+> Demo retired. This repository is kept as a code reference.
 
 ## Table of Contents
 
 - [Overview](#overview)
 - [Architecture](#architecture)
-- [Live Demo](#live-demo)
 - [Screenshot](#screenshot)
 - [Quick Start](#quick-start)
 - [Environment Variables](#environment-variables)
@@ -31,10 +30,6 @@ HashNotes is a Next.js App Router application that lets you create short notes a
 - Proxy with strict Content Security Policy in production (`proxy.ts`).
 - Client UI components: `NoteForm`, `NotesList`, `NotePanel`.
 - Local cache using `localStorage` merged with server listing after hydration.
-
-## Live Demo
-
-- https://hashnotes.casaislabs.com
 
 ## Screenshot
 
